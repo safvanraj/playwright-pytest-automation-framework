@@ -5,3 +5,5 @@ test-results/
 report/
 report.html
 .env
+jmeter/results.jtl
+jmeter/*.log
